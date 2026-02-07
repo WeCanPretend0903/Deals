@@ -1,0 +1,7 @@
+{
+  "name": "HyperLocal Deals",
+  "description": "A geospatial deal aggregation platform featuring dual map/list views and real-time location services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

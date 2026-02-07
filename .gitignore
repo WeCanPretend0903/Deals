@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+venv/
+.env
+
+# Build
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Database
+*.db
+*.sqlite3
+
+# System
+.DS_Store
